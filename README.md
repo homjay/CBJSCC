@@ -2,6 +2,9 @@
 
 PyTorch implementation for **Channel-Blind Joint Source-Channel Coding for
 Wireless Image Transmission**.
+
+[Published paper in *Sensors*](https://doi.org/10.3390/s24124005) · [arXiv preprint](https://arxiv.org/abs/2306.15183)
+
 The code is organized around the standard JSCC pipeline:
 
 ```text
@@ -20,10 +23,7 @@ Transmission**. It is intended for training, evaluation, and reproduction of the
 main simulation behavior, rather than as a direct dump of the original
 experimental workspace.
 
-For the earlier [SI-JSCC](https://github.com/homjay/SI-JSCC) repository, the
-`inference` branch keeps the original inference notebook and released
-pretrained weights, while the `training` branch points to this cleaned
-training/evaluation code. Pretrained checkpoints are not bundled in the
+The [inference branch](https://github.com/homjay/CBJSCC/tree/inference) preserves the original SI-JSCC notebook and links to the pretrained weights. Pretrained checkpoints are not bundled in the
 training code by default; users should either train models with the commands
 below or use the `inference` branch when they need the original inference
 assets.
