@@ -1,4 +1,8 @@
-# SI-JSCC: SNR-Independent Joint Source-Channel Coding for Wireless Image Transmission
+# CBJSCC: Original SI-JSCC inference notebook
+
+[Published paper in *Sensors*](https://doi.org/10.3390/s24124005) · [arXiv preprint](https://arxiv.org/abs/2306.15183)
+
+This branch retains the original SI-JSCC file names. For training and evaluation, see the [training branch](https://github.com/homjay/CBJSCC/tree/training).
 
 ## Usage
 
@@ -10,9 +14,5 @@ To use SI-JSCC, please follow the steps below:
 
 The pre-trained model for SI-JSCC can be downloaded from the following links:
 
-- [google driver](https://drive.google.com/file/d/1UxkqoOhQ1fxDgZ2C1_Clw42KTlJUXukr/view?usp=sharing)
-- [cuc driver](https://kod.cuc.edu.cn/#s/9iPxnSSQ)
-
-Please note that currently, we only provide pre-trained models and validation code.
-
-The source code will be released after the paper is accepted.
+- [Google Drive](https://drive.google.com/file/d/1UxkqoOhQ1fxDgZ2C1_Clw42KTlJUXukr/view?usp=sharing)
+- [CUC](https://kod.cuc.edu.cn/#s/9iPxnSSQ)
