@@ -3,10 +3,29 @@
 This repository is the public code entry for **Channel-Blind Joint Source-Channel
 Coding for Wireless Image Transmission**.
 
-- [Inference branch](https://github.com/homjay/SI-JSCC/tree/inference): original inference notebook and released pretrained weights.
-- [Training branch](https://github.com/homjay/SI-JSCC/tree/training): cleaned training and evaluation code for reproducing the paper experiments.
+[Published paper in *Sensors*](https://doi.org/10.3390/s24124005) · [arXiv preprint](https://arxiv.org/abs/2306.15183)
+
+Earlier versions of the preprint refer to CBJSCC as SIJSCC. The original notebook uses the name SI-JSCC.
+
+- [Inference branch](https://github.com/homjay/CBJSCC/tree/inference): original inference notebook and released pretrained weights.
+- [Training branch](https://github.com/homjay/CBJSCC/tree/training): cleaned training and evaluation code for reproducing the paper experiments.
 
 The training branch contains the reorganized CBJSCC implementation and also includes the ADJSCC and DeepJSCC baseline modules used for comparison.
+
+## Citation
+
+```bibtex
+@article{yuan2024channelblind,
+  author  = {Yuan, Hongjie and Xu, Weizhang and Wang, Yuhuan and Wang, Xingxing},
+  title   = {Channel-Blind Joint Source--Channel Coding for Wireless Image Transmission},
+  journal = {Sensors},
+  year    = {2024},
+  volume  = {24},
+  number  = {12},
+  pages   = {4005},
+  doi     = {10.3390/s24124005}
+}
+```
 
 ## Author's Note
 
